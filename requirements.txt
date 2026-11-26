@@ -1,3 +1,5 @@
 ultralytics
 psutil
 opencv-python
+requests
+lap>=0.5.12
