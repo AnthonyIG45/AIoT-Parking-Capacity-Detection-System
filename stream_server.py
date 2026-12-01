@@ -10,7 +10,7 @@ PAGE = b"""<!doctype html>
 <title>Parking Gate Live View</title>
 <style>
   body { margin: 0; background: #111; display: flex; justify-content: center; }
-  img { width: 100%; max-width: 640px; height: auto; align-self: flex-start; }
+  img { width: 100%; max-width: 960px; height: auto; align-self: flex-start; }
 </style>
 </head>
 <body><img src="/stream" alt="Live camera feed"></body>
